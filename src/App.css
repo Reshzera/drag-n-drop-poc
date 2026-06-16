@@ -1,0 +1,81 @@
+.app {
+  min-height: 100vh;
+  padding: 32px;
+  background: #f5f5f5;
+}
+
+.intro {
+  max-width: 640px;
+  margin-bottom: 32px;
+}
+
+.eyebrow {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+h1 {
+  margin: 0 0 12px;
+}
+
+p {
+  margin: 0;
+}
+
+code {
+  background: #e8e8e8;
+  padding: 2px 4px;
+}
+
+.demo {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.note,
+.drop-zone {
+  border: 2px solid #333;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.note {
+  cursor: grab;
+  background: #fff3a3;
+  user-select: none;
+}
+
+.note:active {
+  cursor: grabbing;
+}
+
+.note span,
+.drop-zone span {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #555;
+}
+
+.note strong {
+  display: block;
+}
+
+.drop-zone {
+  width: 320px;
+  min-height: 160px;
+  background: #ffffff;
+}
+
+.drop-zone::after {
+  content: attr(data-status);
+  display: block;
+  margin-top: 24px;
+  font-weight: bold;
+}
+
+.drop-zone:hover {
+  background: #eef7ff;
+}
